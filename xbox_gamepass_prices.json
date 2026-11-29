@@ -3,7 +3,7 @@
     "region_code": "ar-AE",
     "currency": "USD",
     "url": "https://www.xbox.com/ar-AE/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:08:11.307335+00:00",
+    "scraped_at": "2026-11-29T09:08:00.135419+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -47,7 +47,7 @@
     "region_code": "ar-BH",
     "currency": "BHD",
     "url": "https://www.xbox.com/ar-BH/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:17.633721+00:00",
+    "scraped_at": "2026-11-29T09:08:07.895758+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -64,7 +64,7 @@
     "region_code": "ar-DZ",
     "currency": "DZD",
     "url": "https://www.xbox.com/ar-DZ/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:23.725076+00:00",
+    "scraped_at": "2026-11-29T09:08:16.762912+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -81,7 +81,7 @@
     "region_code": "ar-EG",
     "currency": "EGP",
     "url": "https://www.xbox.com/ar-EG/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:30.197362+00:00",
+    "scraped_at": "2026-11-29T09:08:24.528329+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -98,7 +98,7 @@
     "region_code": "ar-KW",
     "currency": "KWD",
     "url": "https://www.xbox.com/ar-KW/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:38.732913+00:00",
+    "scraped_at": "2026-11-29T09:08:30.844243+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -115,7 +115,7 @@
     "region_code": "ar-LY",
     "currency": "USD",
     "url": "https://www.xbox.com/ar-LY/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:46.612208+00:00",
+    "scraped_at": "2026-11-29T09:08:37.256265+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -132,7 +132,7 @@
     "region_code": "ar-MA",
     "currency": "MAD",
     "url": "https://www.xbox.com/ar-MA/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:08:52.965335+00:00",
+    "scraped_at": "2026-11-29T09:08:45.396103+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -149,7 +149,7 @@
     "region_code": "ar-OM",
     "currency": "OMR",
     "url": "https://www.xbox.com/ar-OM/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:09:00.321664+00:00",
+    "scraped_at": "2026-11-29T09:08:54.457624+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -166,7 +166,7 @@
     "region_code": "ar-QA",
     "currency": "QAR",
     "url": "https://www.xbox.com/ar-QA/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:09:05.925461+00:00",
+    "scraped_at": "2026-11-29T09:09:00.496155+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -183,7 +183,7 @@
     "region_code": "ar-SA",
     "currency": "SAR",
     "url": "https://www.xbox.com/ar-SA/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:09.196468+00:00",
+    "scraped_at": "2026-11-29T09:09:06.116002+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -227,7 +227,7 @@
     "region_code": "ar-TN",
     "currency": "TND",
     "url": "https://www.xbox.com/ar-TN/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:09:14.973585+00:00",
+    "scraped_at": "2026-11-29T09:09:12.481920+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -244,7 +244,7 @@
     "region_code": "he-IL",
     "currency": "ILS",
     "url": "https://www.xbox.com/he-IL/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:20.320781+00:00",
+    "scraped_at": "2026-11-29T09:09:15.850285+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -288,7 +288,7 @@
     "region_code": "bg-BG",
     "currency": "EUR",
     "url": "https://www.xbox.com/bg-BG/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:09:26.596921+00:00",
+    "scraped_at": "2026-11-29T09:09:21.874460+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -305,7 +305,7 @@
     "region_code": "cs-CZ",
     "currency": "CZK",
     "url": "https://www.xbox.com/cs-CZ/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:30.207523+00:00",
+    "scraped_at": "2026-11-29T09:09:27.242766+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -349,7 +349,7 @@
     "region_code": "da-DK",
     "currency": "DKK",
     "url": "https://www.xbox.com/da-DK/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:35.761673+00:00",
+    "scraped_at": "2026-11-29T09:09:32.777446+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -393,7 +393,7 @@
     "region_code": "de-AT",
     "currency": "EUR",
     "url": "https://www.xbox.com/de-AT/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:39.312471+00:00",
+    "scraped_at": "2026-11-29T09:09:41.153557+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -437,7 +437,7 @@
     "region_code": "de-CH",
     "currency": "CHF",
     "url": "https://www.xbox.com/de-CH/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:09:44.542642+00:00",
+    "scraped_at": "2026-11-29T09:09:47.160422+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -482,14 +482,14 @@
     "currency": "EUR",
     "url": "https://www.xbox.com/de-DE/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/de-DE/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:10:15.586751+00:00",
+    "scraped_at": "2026-11-29T09:10:18.197446+00:00",
     "plans": []
   },
   {
     "region_code": "de-LI",
     "currency": "CHF",
     "url": "https://www.xbox.com/de-LI/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:10:21.815565+00:00",
+    "scraped_at": "2026-11-29T09:10:25.910802+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -506,7 +506,7 @@
     "region_code": "de-LU",
     "currency": "EUR",
     "url": "https://www.xbox.com/de-LU/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:10:28.314545+00:00",
+    "scraped_at": "2026-11-29T09:10:33.276490+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -523,7 +523,7 @@
     "region_code": "el-GR",
     "currency": "EUR",
     "url": "https://www.xbox.com/el-GR/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:10:31.978611+00:00",
+    "scraped_at": "2026-11-29T09:10:37.763780+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -567,7 +567,7 @@
     "region_code": "en-CY",
     "currency": "EUR",
     "url": "https://www.xbox.com/en-CY/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:10:38.054912+00:00",
+    "scraped_at": "2026-11-29T09:10:45.930407+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -585,14 +585,14 @@
     "currency": "GBP",
     "url": "https://www.xbox.com/en-GB/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-GB/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:11:09.108064+00:00",
+    "scraped_at": "2026-11-29T09:11:16.975090+00:00",
     "plans": []
   },
   {
     "region_code": "en-IE",
     "currency": "EUR",
     "url": "https://www.xbox.com/en-IE/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:11:15.110148+00:00",
+    "scraped_at": "2026-11-29T09:11:22.590844+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -636,7 +636,7 @@
     "region_code": "es-ES",
     "currency": "EUR",
     "url": "https://www.xbox.com/es-ES/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:11:20.612544+00:00",
+    "scraped_at": "2026-11-29T09:11:28.180132+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -680,7 +680,7 @@
     "region_code": "et-EE",
     "currency": "EUR",
     "url": "https://www.xbox.com/et-EE/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:11:27.284261+00:00",
+    "scraped_at": "2026-11-29T09:11:35.850869+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -697,7 +697,7 @@
     "region_code": "fi-FI",
     "currency": "EUR",
     "url": "https://www.xbox.com/fi-FI/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:11:33.405142+00:00",
+    "scraped_at": "2026-11-29T09:11:41.634878+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -741,7 +741,7 @@
     "region_code": "fr-BE",
     "currency": "EUR",
     "url": "https://www.xbox.com/fr-BE/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:11:37.291171+00:00",
+    "scraped_at": "2026-11-29T09:11:47.224377+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -785,7 +785,7 @@
     "region_code": "fr-CH",
     "currency": "CHF",
     "url": "https://www.xbox.com/fr-CH/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:11:45.324339+00:00",
+    "scraped_at": "2026-11-29T09:11:53.985175+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -803,14 +803,14 @@
     "currency": "EUR",
     "url": "https://www.xbox.com/fr-FR/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/fr-FR/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:12:16.364920+00:00",
+    "scraped_at": "2026-11-29T09:12:25.026688+00:00",
     "plans": []
   },
   {
     "region_code": "fr-LU",
     "currency": "EUR",
     "url": "https://www.xbox.com/fr-LU/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:12:24.569048+00:00",
+    "scraped_at": "2026-11-29T09:12:32.977925+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -827,7 +827,7 @@
     "region_code": "hr-HR",
     "currency": "EUR",
     "url": "https://www.xbox.com/hr-HR/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:12:33.453022+00:00",
+    "scraped_at": "2026-11-29T09:12:39.361470+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -844,7 +844,7 @@
     "region_code": "hu-HU",
     "currency": "HUF",
     "url": "https://www.xbox.com/hu-HU/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:12:41.027031+00:00",
+    "scraped_at": "2026-11-29T09:12:45.275310+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -888,7 +888,7 @@
     "region_code": "is-IS",
     "currency": "ISK",
     "url": "https://www.xbox.com/is-IS/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:12:47.702936+00:00",
+    "scraped_at": "2026-11-29T09:12:54.805407+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -905,7 +905,7 @@
     "region_code": "it-IT",
     "currency": "EUR",
     "url": "https://www.xbox.com/it-IT/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:13:04.209137+00:00",
+    "scraped_at": "2026-11-29T09:13:00.105689+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -949,7 +949,7 @@
     "region_code": "lt-LT",
     "currency": "EUR",
     "url": "https://www.xbox.com/lt-LT/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:13:18.049534+00:00",
+    "scraped_at": "2026-11-29T09:13:06.457898+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -966,7 +966,7 @@
     "region_code": "lv-LV",
     "currency": "EUR",
     "url": "https://www.xbox.com/lv-LV/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:13:27.177458+00:00",
+    "scraped_at": "2026-11-29T09:13:11.775495+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -983,7 +983,7 @@
     "region_code": "mk-MK",
     "currency": "USD",
     "url": "https://www.xbox.com/mk-MK/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:13:35.233737+00:00",
+    "scraped_at": "2026-11-29T09:13:19.518452+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1000,7 +1000,7 @@
     "region_code": "mt-MT",
     "currency": "EUR",
     "url": "https://www.xbox.com/mt-MT/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:13:42.808477+00:00",
+    "scraped_at": "2026-11-29T09:13:29.332670+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1017,7 +1017,7 @@
     "region_code": "nb-NO",
     "currency": "NOK",
     "url": "https://www.xbox.com/nb-NO/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:13:48.332910+00:00",
+    "scraped_at": "2026-11-29T09:13:34.892596+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1061,7 +1061,7 @@
     "region_code": "nl-BE",
     "currency": "EUR",
     "url": "https://www.xbox.com/nl-BE/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:13:54.135420+00:00",
+    "scraped_at": "2026-11-29T09:13:39.305295+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1105,7 +1105,7 @@
     "region_code": "nl-NL",
     "currency": "EUR",
     "url": "https://www.xbox.com/nl-NL/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:00.258396+00:00",
+    "scraped_at": "2026-11-29T09:13:45.352118+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1149,7 +1149,7 @@
     "region_code": "pl-PL",
     "currency": "PLN",
     "url": "https://www.xbox.com/pl-PL/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:05.754422+00:00",
+    "scraped_at": "2026-11-29T09:13:49.869402+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1193,7 +1193,7 @@
     "region_code": "pt-PT",
     "currency": "EUR",
     "url": "https://www.xbox.com/pt-PT/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:09.045678+00:00",
+    "scraped_at": "2026-11-29T09:13:55.244204+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1237,7 +1237,7 @@
     "region_code": "ro-MD",
     "currency": "USD",
     "url": "https://www.xbox.com/ro-MD/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:15.418322+00:00",
+    "scraped_at": "2026-11-29T09:14:03.470215+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1254,7 +1254,7 @@
     "region_code": "ro-RO",
     "currency": "RON",
     "url": "https://www.xbox.com/ro-RO/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:20.859203+00:00",
+    "scraped_at": "2026-11-29T09:14:11.397405+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1271,14 +1271,14 @@
     "region_code": "ru-RU",
     "currency": "RUB",
     "url": "https://www.xbox.com/ru-RU/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:26.952539+00:00",
+    "scraped_at": "2026-11-29T09:14:16.938744+00:00",
     "plans": []
   },
   {
     "region_code": "sk-SK",
     "currency": "EUR",
     "url": "https://www.xbox.com/sk-SK/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:31.300568+00:00",
+    "scraped_at": "2026-11-29T09:14:22.972391+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1322,7 +1322,7 @@
     "region_code": "sl-SI",
     "currency": "EUR",
     "url": "https://www.xbox.com/sl-SI/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:37.045533+00:00",
+    "scraped_at": "2026-11-29T09:14:30.600428+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1339,7 +1339,7 @@
     "region_code": "sq-AL",
     "currency": "USD",
     "url": "https://www.xbox.com/sq-AL/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:45.039077+00:00",
+    "scraped_at": "2026-11-29T09:14:36.813968+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1356,7 +1356,7 @@
     "region_code": "sv-SE",
     "currency": "SEK",
     "url": "https://www.xbox.com/sv-SE/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:48.510310+00:00",
+    "scraped_at": "2026-11-29T09:14:42.061527+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1400,7 +1400,7 @@
     "region_code": "tr-TR",
     "currency": "TRY",
     "url": "https://www.xbox.com/tr-TR/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:14:52.789751+00:00",
+    "scraped_at": "2026-11-29T09:14:45.160637+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1444,7 +1444,7 @@
     "region_code": "uk-UA",
     "currency": "UAH",
     "url": "https://www.xbox.com/uk-UA/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:14:58.517828+00:00",
+    "scraped_at": "2026-11-29T09:14:50.586926+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1461,7 +1461,7 @@
     "region_code": "bs-Latn-BA",
     "currency": "USD",
     "url": "https://www.xbox.com/bs-Latn-BA/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:15:06.129937+00:00",
+    "scraped_at": "2026-11-29T09:14:56.973925+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1478,7 +1478,7 @@
     "region_code": "sr-Latn-ME",
     "currency": "EUR",
     "url": "https://www.xbox.com/sr-Latn-ME/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:15:11.328326+00:00",
+    "scraped_at": "2026-11-29T09:15:02.260955+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1495,7 +1495,7 @@
     "region_code": "sr-Latn-RS",
     "currency": "RSD",
     "url": "https://www.xbox.com/sr-Latn-RS/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:15:20.408828+00:00",
+    "scraped_at": "2026-11-29T09:15:08.216891+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1513,14 +1513,14 @@
     "currency": "AUD",
     "url": "https://www.xbox.com/en-AU/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-AU/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:15:51.455268+00:00",
+    "scraped_at": "2026-11-29T09:15:39.257998+00:00",
     "plans": []
   },
   {
     "region_code": "en-HK",
     "currency": "HKD",
     "url": "https://www.xbox.com/en-HK/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:15:55.677411+00:00",
+    "scraped_at": "2026-11-29T09:15:43.432863+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1564,7 +1564,7 @@
     "region_code": "en-IN",
     "currency": "INR",
     "url": "https://www.xbox.com/en-IN/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:15:59.646805+00:00",
+    "scraped_at": "2026-11-29T09:15:46.475341+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1608,7 +1608,7 @@
     "region_code": "en-MY",
     "currency": "MYR",
     "url": "https://www.xbox.com/en-MY/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:06.936735+00:00",
+    "scraped_at": "2026-11-29T09:15:51.832420+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1625,7 +1625,7 @@
     "region_code": "en-NZ",
     "currency": "NZD",
     "url": "https://www.xbox.com/en-NZ/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:16:10.432102+00:00",
+    "scraped_at": "2026-11-29T09:15:55.200969+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1669,7 +1669,7 @@
     "region_code": "en-PH",
     "currency": "PHP",
     "url": "https://www.xbox.com/en-PH/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:15.777290+00:00",
+    "scraped_at": "2026-11-29T09:16:00.435983+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1686,7 +1686,7 @@
     "region_code": "en-SG",
     "currency": "SGD",
     "url": "https://www.xbox.com/en-SG/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:16:19.237989+00:00",
+    "scraped_at": "2026-11-29T09:16:03.969909+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1730,7 +1730,7 @@
     "region_code": "id-ID",
     "currency": "IDR",
     "url": "https://www.xbox.com/id-ID/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:25.470955+00:00",
+    "scraped_at": "2026-11-29T09:16:11.348024+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1747,7 +1747,7 @@
     "region_code": "ja-JP",
     "currency": "JPY",
     "url": "https://www.xbox.com/ja-JP/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:16:31.140767+00:00",
+    "scraped_at": "2026-11-29T09:16:15.360418+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1791,7 +1791,7 @@
     "region_code": "ka-GE",
     "currency": "USD",
     "url": "https://www.xbox.com/ka-GE/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:37.147584+00:00",
+    "scraped_at": "2026-11-29T09:16:21.542477+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1808,7 +1808,7 @@
     "region_code": "ko-KR",
     "currency": "KRW",
     "url": "https://www.xbox.com/ko-KR/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:16:40.901711+00:00",
+    "scraped_at": "2026-11-29T09:16:27.119555+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1852,7 +1852,7 @@
     "region_code": "th-TH",
     "currency": "THB",
     "url": "https://www.xbox.com/th-TH/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:46.436060+00:00",
+    "scraped_at": "2026-11-29T09:16:34.526813+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1869,7 +1869,7 @@
     "region_code": "vi-VN",
     "currency": "VND",
     "url": "https://www.xbox.com/vi-VN/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:16:54.439620+00:00",
+    "scraped_at": "2026-11-29T09:16:40.950880+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1886,7 +1886,7 @@
     "region_code": "zh-HK",
     "currency": "HKD",
     "url": "https://www.xbox.com/zh-HK/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:16:59.561814+00:00",
+    "scraped_at": "2026-11-29T09:16:44.880225+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1930,7 +1930,7 @@
     "region_code": "zh-TW",
     "currency": "TWD",
     "url": "https://www.xbox.com/zh-TW/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:17:05.167633+00:00",
+    "scraped_at": "2026-11-29T09:16:48.919145+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -1974,7 +1974,7 @@
     "region_code": "en-ZA",
     "currency": "ZAR",
     "url": "https://www.xbox.com/en-ZA/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:17:10.628340+00:00",
+    "scraped_at": "2026-11-29T09:16:53.381532+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2019,7 +2019,7 @@
     "currency": "CAD",
     "url": "https://www.xbox.com/en-CA/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-CA/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:17:41.687154+00:00",
+    "scraped_at": "2026-11-29T09:17:24.420263+00:00",
     "plans": []
   },
   {
@@ -2027,14 +2027,14 @@
     "currency": "USD",
     "url": "https://www.xbox.com/en-US/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-US/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:18:12.727055+00:00",
+    "scraped_at": "2026-11-29T09:17:55.466958+00:00",
     "plans": []
   },
   {
     "region_code": "es-AR",
     "currency": "ARS",
     "url": "https://www.xbox.com/es-AR/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:18:18.188119+00:00",
+    "scraped_at": "2026-11-29T09:17:59.503512+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2078,7 +2078,7 @@
     "region_code": "es-BO",
     "currency": "USD",
     "url": "https://www.xbox.com/es-BO/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:18:26.606434+00:00",
+    "scraped_at": "2026-11-29T09:18:04.879689+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2095,7 +2095,7 @@
     "region_code": "es-CL",
     "currency": "CLP",
     "url": "https://www.xbox.com/es-CL/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:18:30.525215+00:00",
+    "scraped_at": "2026-11-29T09:18:10.664270+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2139,7 +2139,7 @@
     "region_code": "es-CO",
     "currency": "COP",
     "url": "https://www.xbox.com/es-CO/xbox-game-pass",
-    "scraped_at": "2026-11-22T09:18:36.114713+00:00",
+    "scraped_at": "2026-11-29T09:18:14.829088+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2183,7 +2183,7 @@
     "region_code": "es-CR",
     "currency": "CRC",
     "url": "https://www.xbox.com/es-CR/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:18:43.926629+00:00",
+    "scraped_at": "2026-11-29T09:18:24.574507+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2200,7 +2200,7 @@
     "region_code": "es-EC",
     "currency": "USD",
     "url": "https://www.xbox.com/es-EC/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:18:55.505620+00:00",
+    "scraped_at": "2026-11-29T09:18:31.081537+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2217,7 +2217,7 @@
     "region_code": "es-GT",
     "currency": "GTQ",
     "url": "https://www.xbox.com/es-GT/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:19:02.266345+00:00",
+    "scraped_at": "2026-11-29T09:18:38.893176+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2234,7 +2234,7 @@
     "region_code": "es-HN",
     "currency": "USD",
     "url": "https://www.xbox.com/es-HN/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:19:08.459529+00:00",
+    "scraped_at": "2026-11-29T09:18:46.642698+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2252,14 +2252,14 @@
     "currency": "MXN",
     "url": "https://www.xbox.com/es-MX/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/es-MX/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:19:39.505856+00:00",
+    "scraped_at": "2026-11-29T09:19:17.682764+00:00",
     "plans": []
   },
   {
     "region_code": "es-NI",
     "currency": "USD",
     "url": "https://www.xbox.com/es-NI/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:19:45.054777+00:00",
+    "scraped_at": "2026-11-29T09:19:24.120723+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2276,7 +2276,7 @@
     "region_code": "es-PA",
     "currency": "USD",
     "url": "https://www.xbox.com/es-PA/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:19:50.634868+00:00",
+    "scraped_at": "2026-11-29T09:19:30.295394+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2293,7 +2293,7 @@
     "region_code": "es-PE",
     "currency": "PEN",
     "url": "https://www.xbox.com/es-PE/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:19:57.204425+00:00",
+    "scraped_at": "2026-11-29T09:19:36.677193+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2310,7 +2310,7 @@
     "region_code": "es-PY",
     "currency": "USD",
     "url": "https://www.xbox.com/es-PY/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:20:03.688705+00:00",
+    "scraped_at": "2026-11-29T09:19:42.732096+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2327,7 +2327,7 @@
     "region_code": "es-SV",
     "currency": "USD",
     "url": "https://www.xbox.com/es-SV/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:20:12.945844+00:00",
+    "scraped_at": "2026-11-29T09:19:50.457896+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2344,7 +2344,7 @@
     "region_code": "es-UY",
     "currency": "USD",
     "url": "https://www.xbox.com/es-UY/xbox-game-pass/pc-game-pass",
-    "scraped_at": "2026-11-22T09:20:20.213028+00:00",
+    "scraped_at": "2026-11-29T09:19:57.851285+00:00",
     "plans": [
       {
         "plan": "PC Game Pass",
@@ -2362,7 +2362,7 @@
     "currency": "CAD",
     "url": "https://www.xbox.com/fr-CA/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/fr-CA/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:20:51.253038+00:00",
+    "scraped_at": "2026-11-29T09:20:28.890256+00:00",
     "plans": []
   },
   {
@@ -2370,7 +2370,7 @@
     "currency": "BRL",
     "url": "https://www.xbox.com/pt-BR/xbox-game-pass",
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/pt-BR/xbox-game-pass\", waiting until \"networkidle\"\n",
-    "scraped_at": "2026-11-22T09:21:22.296536+00:00",
+    "scraped_at": "2026-11-29T09:20:59.930781+00:00",
     "plans": []
   }
 ]

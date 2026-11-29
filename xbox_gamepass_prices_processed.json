@@ -1,8 +1,8 @@
 {
-  "_updated_at": "2026-11-22",
+  "_updated_at": "2026-11-29",
   "_top10_cheapest_pc_game_pass": {
     "description": "Top 10 cheapest regions for PC Game Pass (auto-renew monthly price, converted to CNY)",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-11-29",
     "data": [
       {
         "rank": 1,
@@ -11,7 +11,7 @@
         "name_cn": "越南",
         "currency": "VND",
         "auto_renew_price": 79000.0,
-        "auto_renew_price_cny": 20.44
+        "auto_renew_price_cny": 20.38
       },
       {
         "rank": 2,
@@ -20,7 +20,7 @@
         "name_cn": "菲律宾",
         "currency": "PHP",
         "auto_renew_price": 225.0,
-        "auto_renew_price_cny": 23.46
+        "auto_renew_price_cny": 23.52
       },
       {
         "rank": 3,
@@ -29,7 +29,7 @@
         "name_cn": "泰国",
         "currency": "THB",
         "auto_renew_price": 129.0,
-        "auto_renew_price_cny": 25.48
+        "auto_renew_price_cny": 25.47
       },
       {
         "rank": 4,
@@ -38,7 +38,7 @@
         "name_cn": "印度尼西亚",
         "currency": "IDR",
         "auto_renew_price": 82999.0,
-        "auto_renew_price_cny": 30.28
+        "auto_renew_price_cny": 30.14
       },
       {
         "rank": 5,
@@ -47,7 +47,7 @@
         "name_cn": "马来西亚",
         "currency": "MYR",
         "auto_renew_price": 20.0,
-        "auto_renew_price_cny": 32.46
+        "auto_renew_price_cny": 32.35
       },
       {
         "rank": 6,
@@ -56,7 +56,7 @@
         "name_cn": "乌克兰",
         "currency": "UAH",
         "auto_renew_price": 230.0,
-        "auto_renew_price_cny": 34.24
+        "auto_renew_price_cny": 34.0
       },
       {
         "rank": 7,
@@ -65,7 +65,7 @@
         "name_cn": "摩洛哥",
         "currency": "MAD",
         "auto_renew_price": 60.0,
-        "auto_renew_price_cny": 40.11
+        "auto_renew_price_cny": 39.84
       },
       {
         "rank": 8,
@@ -74,7 +74,7 @@
         "name_cn": "利比亚",
         "currency": "USD",
         "auto_renew_price": 6.99,
-        "auto_renew_price_cny": 46.66
+        "auto_renew_price_cny": 46.58
       },
       {
         "rank": 9,
@@ -83,7 +83,7 @@
         "name_cn": "阿尔及利亚",
         "currency": "DZD",
         "auto_renew_price": 1080.0,
-        "auto_renew_price_cny": 52.95
+        "auto_renew_price_cny": 52.42
       },
       {
         "rank": 10,
@@ -92,13 +92,13 @@
         "name_cn": "突尼斯",
         "currency": "TND",
         "auto_renew_price": 23.99,
-        "auto_renew_price_cny": 52.95
+        "auto_renew_price_cny": 52.67
       }
     ]
   },
   "_top10_cheapest_ultimate": {
     "description": "Top 10 cheapest regions for Game Pass Ultimate (auto-renew monthly price, converted to CNY)",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-11-29",
     "data": [
       {
         "rank": 1,
@@ -107,7 +107,7 @@
         "name_cn": "日本",
         "currency": "JPY",
         "auto_renew_price": 1550.0,
-        "auto_renew_price_cny": 65.25
+        "auto_renew_price_cny": 64.74
       },
       {
         "rank": 2,
@@ -116,25 +116,25 @@
         "name_cn": "土耳其",
         "currency": "TRY",
         "auto_renew_price": 529.0,
-        "auto_renew_price_cny": 69.87
+        "auto_renew_price_cny": 69.48
       },
       {
         "rank": 3,
-        "region_code": "en-IN",
-        "name_en": "India",
-        "name_cn": "印度",
-        "currency": "INR",
-        "auto_renew_price": 1089.0,
-        "auto_renew_price_cny": 78.43
-      },
-      {
-        "rank": 4,
         "region_code": "es-CL",
         "name_en": "Chile",
         "name_cn": "智利",
         "currency": "CLP",
         "auto_renew_price": 11990.0,
-        "auto_renew_price_cny": 78.64
+        "auto_renew_price_cny": 77.34
+      },
+      {
+        "rank": 4,
+        "region_code": "en-IN",
+        "name_en": "India",
+        "name_cn": "印度",
+        "currency": "INR",
+        "auto_renew_price": 1089.0,
+        "auto_renew_price_cny": 78.07
       },
       {
         "rank": 5,
@@ -143,25 +143,25 @@
         "name_cn": "阿根廷",
         "currency": "ARS",
         "auto_renew_price": 18999.0,
-        "auto_renew_price_cny": 80.28
+        "auto_renew_price_cny": 78.87
       },
       {
         "rank": 6,
-        "region_code": "en-ZA",
-        "name_en": "South Africa",
-        "name_cn": "南非",
-        "currency": "ZAR",
-        "auto_renew_price": 239.0,
-        "auto_renew_price_cny": 90.55
-      },
-      {
-        "rank": 7,
         "region_code": "zh-TW",
         "name_en": "Taiwan",
         "name_cn": "台湾",
         "currency": "TWD",
         "auto_renew_price": 449.0,
-        "auto_renew_price_cny": 90.9
+        "auto_renew_price_cny": 90.67
+      },
+      {
+        "rank": 7,
+        "region_code": "en-ZA",
+        "name_en": "South Africa",
+        "name_cn": "南非",
+        "currency": "ZAR",
+        "auto_renew_price": 239.0,
+        "auto_renew_price_cny": 91.75
       },
       {
         "rank": 8,
@@ -170,7 +170,7 @@
         "name_cn": "韩国",
         "currency": "KRW",
         "auto_renew_price": 19000.0,
-        "auto_renew_price_cny": 94.23
+        "auto_renew_price_cny": 94.94
       },
       {
         "rank": 9,
@@ -179,7 +179,7 @@
         "name_cn": "哥伦比亚",
         "currency": "COP",
         "auto_renew_price": 49900.0,
-        "auto_renew_price_cny": 97.17
+        "auto_renew_price_cny": 95.27
       },
       {
         "rank": 10,
@@ -188,7 +188,7 @@
         "name_cn": "香港",
         "currency": "HKD",
         "auto_renew_price": 120.0,
-        "auto_renew_price_cny": 102.63
+        "auto_renew_price_cny": 102.14
       }
     ]
   },
@@ -198,43 +198,43 @@
       "name_en": "UAE",
       "name_cn": "阿联酋",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:08:11.307335+00:00",
+      "scraped_at": "2026-11-29T09:08:00.135419+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 9.99,
           "regular_price_raw": "9.99",
-          "regular_price_cny": 66.68
+          "regular_price_cny": 66.58
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 10.99,
           "regular_price_raw": "10.99",
-          "regular_price_cny": 73.36
+          "regular_price_cny": 73.24
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 15.99,
           "regular_price_raw": "15.99",
-          "regular_price_cny": 106.73
+          "regular_price_cny": 106.57
         }
       ]
     },
@@ -243,16 +243,16 @@
       "name_en": "Bahrain",
       "name_cn": "巴林",
       "currency": "BHD",
-      "scraped_at": "2026-11-22T09:08:17.633721+00:00",
+      "scraped_at": "2026-11-29T09:08:07.895758+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 0.4,
           "intro_price_raw": "0.400",
-          "intro_price_cny": 7.09,
+          "intro_price_cny": 7.06,
           "regular_price": 3.5,
           "regular_price_raw": "3,500",
-          "regular_price_cny": 62.01
+          "regular_price_cny": 61.76
         }
       ]
     },
@@ -261,16 +261,16 @@
       "name_en": "Algeria",
       "name_cn": "阿尔及利亚",
       "currency": "DZD",
-      "scraped_at": "2026-11-22T09:08:23.725076+00:00",
+      "scraped_at": "2026-11-29T09:08:16.762912+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 140.0,
           "intro_price_raw": "140.00",
-          "intro_price_cny": 6.86,
+          "intro_price_cny": 6.79,
           "regular_price": 1080.0,
           "regular_price_raw": "1,080.00",
-          "regular_price_cny": 52.95
+          "regular_price_cny": 52.42
         }
       ]
     },
@@ -279,13 +279,13 @@
       "name_en": "Egypt",
       "name_cn": "埃及",
       "currency": "EGP",
-      "scraped_at": "2026-11-22T09:08:30.197362+00:00",
+      "scraped_at": "2026-11-29T09:08:24.528329+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 190000.0,
           "regular_price_raw": "190,000",
-          "regular_price_cny": 23742.61
+          "regular_price_cny": 23229.63
         }
       ]
     },
@@ -294,16 +294,16 @@
       "name_en": "Kuwait",
       "name_cn": "科威特",
       "currency": "KWD",
-      "scraped_at": "2026-11-22T09:08:38.732913+00:00",
+      "scraped_at": "2026-11-29T09:08:30.844243+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 0.3,
           "intro_price_raw": "0.300",
-          "intro_price_cny": 6.45,
+          "intro_price_cny": 6.43,
           "regular_price": 2.75,
           "regular_price_raw": "2,750",
-          "regular_price_cny": 59.15
+          "regular_price_cny": 58.94
         }
       ]
     },
@@ -312,16 +312,16 @@
       "name_en": "Libya",
       "name_cn": "利比亚",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:08:46.612208+00:00",
+      "scraped_at": "2026-11-29T09:08:37.256265+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 6.99,
           "regular_price_raw": "6.99",
-          "regular_price_cny": 46.66
+          "regular_price_cny": 46.58
         }
       ]
     },
@@ -330,16 +330,16 @@
       "name_en": "Morocco",
       "name_cn": "摩洛哥",
       "currency": "MAD",
-      "scraped_at": "2026-11-22T09:08:52.965335+00:00",
+      "scraped_at": "2026-11-29T09:08:45.396103+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 10.99,
           "intro_price_raw": "10.99",
-          "intro_price_cny": 7.35,
+          "intro_price_cny": 7.3,
           "regular_price": 60.0,
           "regular_price_raw": "60.00",
-          "regular_price_cny": 40.11
+          "regular_price_cny": 39.84
         }
       ]
     },
@@ -348,16 +348,16 @@
       "name_en": "Oman",
       "name_cn": "阿曼",
       "currency": "OMR",
-      "scraped_at": "2026-11-22T09:09:00.321664+00:00",
+      "scraped_at": "2026-11-29T09:08:54.457624+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 0.4,
           "intro_price_raw": "0.400",
-          "intro_price_cny": 7.0,
+          "intro_price_cny": 6.93,
           "regular_price": 3.5,
           "regular_price_raw": "3,500",
-          "regular_price_cny": 61.21
+          "regular_price_cny": 60.67
         }
       ]
     },
@@ -366,16 +366,16 @@
       "name_en": "Qatar",
       "name_cn": "卡塔尔",
       "currency": "QAR",
-      "scraped_at": "2026-11-22T09:09:05.925461+00:00",
+      "scraped_at": "2026-11-29T09:09:00.496155+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 3.75,
           "intro_price_raw": "3.75",
-          "intro_price_cny": 6.86,
+          "intro_price_cny": 6.85,
           "regular_price": 30.0,
           "regular_price_raw": "30.00",
-          "regular_price_cny": 54.87
+          "regular_price_cny": 54.77
         }
       ]
     },
@@ -384,43 +384,43 @@
       "name_en": "Saudi Arabia",
       "name_cn": "沙特阿拉伯",
       "currency": "SAR",
-      "scraped_at": "2026-11-22T09:09:09.196468+00:00",
+      "scraped_at": "2026-11-29T09:09:06.116002+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 3.9,
           "intro_price_raw": "3.90",
-          "intro_price_cny": 6.94,
+          "intro_price_cny": 6.93,
           "regular_price": 41.99,
           "regular_price_raw": "41.99",
-          "regular_price_cny": 74.7
+          "regular_price_cny": 74.56
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 3.9,
           "intro_price_raw": "3.90",
-          "intro_price_cny": 6.94,
+          "intro_price_cny": 6.93,
           "regular_price": 29.99,
           "regular_price_raw": "29.99",
-          "regular_price_cny": 53.35
+          "regular_price_cny": 53.25
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 3.9,
           "intro_price_raw": "3.90",
-          "intro_price_cny": 6.94,
+          "intro_price_cny": 6.93,
           "regular_price": 39.99,
           "regular_price_raw": "39.99",
-          "regular_price_cny": 71.15
+          "regular_price_cny": 71.01
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 3.9,
           "intro_price_raw": "3.90",
-          "intro_price_cny": 6.94,
+          "intro_price_cny": 6.93,
           "regular_price": 60.99,
           "regular_price_raw": "60.99",
-          "regular_price_cny": 108.51
+          "regular_price_cny": 108.3
         }
       ]
     },
@@ -429,16 +429,16 @@
       "name_en": "Tunisia",
       "name_cn": "突尼斯",
       "currency": "TND",
-      "scraped_at": "2026-11-22T09:09:14.973585+00:00",
+      "scraped_at": "2026-11-29T09:09:12.481920+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 3.15,
           "intro_price_raw": "3,150",
-          "intro_price_cny": 6.95,
+          "intro_price_cny": 6.92,
           "regular_price": 23.99,
           "regular_price_raw": "23,990",
-          "regular_price_cny": 52.95
+          "regular_price_cny": 52.67
         }
       ]
     },
@@ -447,43 +447,43 @@
       "name_en": "Israel",
       "name_cn": "以色列",
       "currency": "ILS",
-      "scraped_at": "2026-11-22T09:09:20.320781+00:00",
+      "scraped_at": "2026-11-29T09:09:15.850285+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 3.8,
           "intro_price_raw": "3.80",
-          "intro_price_cny": 7.59,
+          "intro_price_cny": 7.61,
           "regular_price": 47.99,
           "regular_price_raw": "47.99",
-          "regular_price_cny": 95.87
+          "regular_price_cny": 96.13
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 3.8,
           "intro_price_raw": "3.80",
-          "intro_price_cny": 7.59,
+          "intro_price_cny": 7.61,
           "regular_price": 39.99,
           "regular_price_raw": "39.99",
-          "regular_price_cny": 79.89
+          "regular_price_cny": 80.1
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 3.8,
           "intro_price_raw": "3.80",
-          "intro_price_cny": 7.59,
+          "intro_price_cny": 7.61,
           "regular_price": 49.99,
           "regular_price_raw": "49.99",
-          "regular_price_cny": 99.87
+          "regular_price_cny": 100.13
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 3.8,
           "intro_price_raw": "3.80",
-          "intro_price_cny": 7.59,
+          "intro_price_cny": 7.61,
           "regular_price": 61.99,
           "regular_price_raw": "61.99",
-          "regular_price_cny": 123.84
+          "regular_price_cny": 124.17
         }
       ]
     },
@@ -492,16 +492,16 @@
       "name_en": "Bulgaria",
       "name_cn": "保加利亚",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:09:26.596921+00:00",
+      "scraped_at": "2026-11-29T09:09:21.874460+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -510,43 +510,43 @@
       "name_en": "Czech Republic",
       "name_cn": "捷克",
       "currency": "CZK",
-      "scraped_at": "2026-11-22T09:09:30.207523+00:00",
+      "scraped_at": "2026-11-29T09:09:27.242766+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 25.9,
           "intro_price_raw": "25,90",
-          "intro_price_cny": 7.75,
+          "intro_price_cny": 7.73,
           "regular_price": 319.0,
           "regular_price_raw": "319",
-          "regular_price_cny": 95.48
+          "regular_price_cny": 95.17
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 25.9,
           "intro_price_raw": "25,90",
-          "intro_price_cny": 7.75,
+          "intro_price_cny": 7.73,
           "regular_price": 239.0,
           "regular_price_raw": "239",
-          "regular_price_cny": 71.54
+          "regular_price_cny": 71.3
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 25.9,
           "intro_price_raw": "25,90",
-          "intro_price_cny": 7.75,
+          "intro_price_cny": 7.73,
           "regular_price": 329.0,
           "regular_price_raw": "329",
-          "regular_price_cny": 98.48
+          "regular_price_cny": 98.15
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 25.9,
           "intro_price_raw": "25,90",
-          "intro_price_cny": 7.75,
+          "intro_price_cny": 7.73,
           "regular_price": 499.0,
           "regular_price_raw": "499",
-          "regular_price_cny": 149.36
+          "regular_price_cny": 148.87
         }
       ]
     },
@@ -555,43 +555,43 @@
       "name_en": "Denmark",
       "name_cn": "丹麦",
       "currency": "DKK",
-      "scraped_at": "2026-11-22T09:09:35.761673+00:00",
+      "scraped_at": "2026-11-29T09:09:32.777446+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 9.79,
+          "intro_price_cny": 9.75,
           "regular_price": 89.0,
           "regular_price_raw": "89",
-          "regular_price_cny": 87.17
+          "regular_price_cny": 86.81
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 9.79,
+          "intro_price_cny": 9.75,
           "regular_price": 65.0,
           "regular_price_raw": "65",
-          "regular_price_cny": 63.66
+          "regular_price_cny": 63.4
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 9.79,
+          "intro_price_cny": 9.75,
           "regular_price": 99.0,
           "regular_price_raw": "99",
-          "regular_price_cny": 96.96
+          "regular_price_cny": 96.56
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 9.79,
+          "intro_price_cny": 9.75,
           "regular_price": 149.0,
           "regular_price_raw": "149",
-          "regular_price_cny": 145.94
+          "regular_price_cny": 145.33
         }
       ]
     },
@@ -600,43 +600,43 @@
       "name_en": "Austria",
       "name_cn": "奥地利",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:09:39.312471+00:00",
+      "scraped_at": "2026-11-29T09:09:41.153557+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -645,43 +645,43 @@
       "name_en": "Switzerland (DE)",
       "name_cn": "瑞士(德语)",
       "currency": "CHF",
-      "scraped_at": "2026-11-22T09:09:44.542642+00:00",
+      "scraped_at": "2026-11-29T09:09:47.160422+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 13.99,
           "regular_price_raw": "13.99",
-          "regular_price_cny": 111.11
+          "regular_price_cny": 111.52
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 9.99,
           "regular_price_raw": "9.99",
-          "regular_price_cny": 79.34
+          "regular_price_cny": 79.63
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 14.99,
           "regular_price_raw": "14.99",
-          "regular_price_cny": 119.05
+          "regular_price_cny": 119.49
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 22.99,
           "regular_price_raw": "22.99",
-          "regular_price_cny": 182.59
+          "regular_price_cny": 183.26
         }
       ]
     },
@@ -690,7 +690,7 @@
       "name_en": "Germany",
       "name_cn": "德国",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:10:15.586751+00:00",
+      "scraped_at": "2026-11-29T09:10:18.197446+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/de-DE/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -698,16 +698,16 @@
       "name_en": "Liechtenstein",
       "name_cn": "列支敦士登",
       "currency": "CHF",
-      "scraped_at": "2026-11-22T09:10:21.815565+00:00",
+      "scraped_at": "2026-11-29T09:10:25.910802+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 14.5,
           "regular_price_raw": "14.50",
-          "regular_price_cny": 115.16
+          "regular_price_cny": 115.58
         }
       ]
     },
@@ -716,16 +716,16 @@
       "name_en": "Luxembourg (DE)",
       "name_cn": "卢森堡(德语)",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:10:28.314545+00:00",
+      "scraped_at": "2026-11-29T09:10:33.276490+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -734,43 +734,43 @@
       "name_en": "Greece",
       "name_cn": "希腊",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:10:31.978611+00:00",
+      "scraped_at": "2026-11-29T09:10:37.763780+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -779,16 +779,16 @@
       "name_en": "Cyprus",
       "name_cn": "塞浦路斯",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:10:38.054912+00:00",
+      "scraped_at": "2026-11-29T09:10:45.930407+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11.99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -797,7 +797,7 @@
       "name_en": "United Kingdom",
       "name_cn": "英国",
       "currency": "GBP",
-      "scraped_at": "2026-11-22T09:11:09.108064+00:00",
+      "scraped_at": "2026-11-29T09:11:16.975090+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-GB/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -805,43 +805,43 @@
       "name_en": "Ireland",
       "name_cn": "爱尔兰",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:11:15.110148+00:00",
+      "scraped_at": "2026-11-29T09:11:22.590844+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12.99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8.99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12.99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20.99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -850,43 +850,43 @@
       "name_en": "Spain",
       "name_cn": "西班牙",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:11:20.612544+00:00",
+      "scraped_at": "2026-11-29T09:11:28.180132+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -895,16 +895,16 @@
       "name_en": "Estonia",
       "name_cn": "爱沙尼亚",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:11:27.284261+00:00",
+      "scraped_at": "2026-11-29T09:11:35.850869+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -913,43 +913,43 @@
       "name_en": "Finland",
       "name_cn": "芬兰",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:11:33.405142+00:00",
+      "scraped_at": "2026-11-29T09:11:41.634878+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -958,43 +958,43 @@
       "name_en": "Belgium (FR)",
       "name_cn": "比利时(法语)",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:11:37.291171+00:00",
+      "scraped_at": "2026-11-29T09:11:47.224377+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1003,16 +1003,16 @@
       "name_en": "Switzerland (FR)",
       "name_cn": "瑞士(法语)",
       "currency": "CHF",
-      "scraped_at": "2026-11-22T09:11:45.324339+00:00",
+      "scraped_at": "2026-11-29T09:11:53.985175+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.94,
+          "intro_price_cny": 7.97,
           "regular_price": 9.99,
           "regular_price_raw": "9.99",
-          "regular_price_cny": 79.34
+          "regular_price_cny": 79.63
         }
       ]
     },
@@ -1021,7 +1021,7 @@
       "name_en": "France",
       "name_cn": "法国",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:12:16.364920+00:00",
+      "scraped_at": "2026-11-29T09:12:25.026688+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/fr-FR/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -1029,13 +1029,13 @@
       "name_en": "Luxembourg (FR)",
       "name_cn": "卢森堡(法语)",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:12:24.569048+00:00",
+      "scraped_at": "2026-11-29T09:12:32.977925+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1044,16 +1044,16 @@
       "name_en": "Croatia",
       "name_cn": "克罗地亚",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:12:33.453022+00:00",
+      "scraped_at": "2026-11-29T09:12:39.361470+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1062,43 +1062,43 @@
       "name_en": "Hungary",
       "name_cn": "匈牙利",
       "currency": "HUF",
-      "scraped_at": "2026-11-22T09:12:41.027031+00:00",
+      "scraped_at": "2026-11-29T09:12:45.275310+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 350.0,
           "intro_price_raw": "350",
-          "intro_price_cny": 6.96,
+          "intro_price_cny": 6.9,
           "regular_price": 5090.0,
           "regular_price_raw": "5090",
-          "regular_price_cny": 101.29
+          "regular_price_cny": 100.37
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 350.0,
           "intro_price_raw": "350",
-          "intro_price_cny": 6.96,
+          "intro_price_cny": 6.9,
           "regular_price": 3590.0,
           "regular_price_raw": "3590",
-          "regular_price_cny": 71.44
+          "regular_price_cny": 70.79
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 350.0,
           "intro_price_raw": "350",
-          "intro_price_cny": 6.96,
+          "intro_price_cny": 6.9,
           "regular_price": 4990.0,
           "regular_price_raw": "4990",
-          "regular_price_cny": 99.3
+          "regular_price_cny": 98.4
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 350.0,
           "intro_price_raw": "350",
-          "intro_price_cny": 6.96,
+          "intro_price_cny": 6.9,
           "regular_price": 7090.0,
           "regular_price_raw": "7090",
-          "regular_price_cny": 141.09
+          "regular_price_cny": 139.81
         }
       ]
     },
@@ -1107,16 +1107,16 @@
       "name_en": "Iceland",
       "name_cn": "冰岛",
       "currency": "ISK",
-      "scraped_at": "2026-11-22T09:12:47.702936+00:00",
+      "scraped_at": "2026-11-29T09:12:54.805407+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 144.0,
           "intro_price_raw": "144",
-          "intro_price_cny": 7.7,
+          "intro_price_cny": 7.66,
           "regular_price": 1350.0,
           "regular_price_raw": "1,350",
-          "regular_price_cny": 72.2
+          "regular_price_cny": 71.82
         }
       ]
     },
@@ -1125,43 +1125,43 @@
       "name_en": "Italy",
       "name_cn": "意大利",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:13:04.209137+00:00",
+      "scraped_at": "2026-11-29T09:13:00.105689+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1170,16 +1170,16 @@
       "name_en": "Lithuania",
       "name_cn": "立陶宛",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:13:18.049534+00:00",
+      "scraped_at": "2026-11-29T09:13:06.457898+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1188,16 +1188,16 @@
       "name_en": "Latvia",
       "name_cn": "拉脱维亚",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:13:27.177458+00:00",
+      "scraped_at": "2026-11-29T09:13:11.775495+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1206,16 +1206,16 @@
       "name_en": "North Macedonia",
       "name_cn": "北马其顿",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:13:35.233737+00:00",
+      "scraped_at": "2026-11-29T09:13:19.518452+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 8.99,
           "regular_price_raw": "8.99",
-          "regular_price_cny": 60.01
+          "regular_price_cny": 59.91
         }
       ]
     },
@@ -1224,16 +1224,16 @@
       "name_en": "Malta",
       "name_cn": "马耳他",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:13:42.808477+00:00",
+      "scraped_at": "2026-11-29T09:13:29.332670+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11.99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1242,43 +1242,43 @@
       "name_en": "Norway",
       "name_cn": "挪威",
       "currency": "NOK",
-      "scraped_at": "2026-11-22T09:13:48.332910+00:00",
+      "scraped_at": "2026-11-29T09:13:34.892596+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.84,
+          "intro_price_cny": 6.8,
           "regular_price": 139.0,
           "regular_price_raw": "139",
-          "regular_price_cny": 95.05
+          "regular_price_cny": 94.51
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.84,
+          "intro_price_cny": 6.8,
           "regular_price": 105.0,
           "regular_price_raw": "105",
-          "regular_price_cny": 71.8
+          "regular_price_cny": 71.39
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.84,
+          "intro_price_cny": 6.8,
           "regular_price": 149.0,
           "regular_price_raw": "149",
-          "regular_price_cny": 101.88
+          "regular_price_cny": 101.31
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.84,
+          "intro_price_cny": 6.8,
           "regular_price": 209.0,
           "regular_price_raw": "209",
-          "regular_price_cny": 142.91
+          "regular_price_cny": 142.11
         }
       ]
     },
@@ -1287,43 +1287,43 @@
       "name_en": "Belgium (NL)",
       "name_cn": "比利时(荷语)",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:13:54.135420+00:00",
+      "scraped_at": "2026-11-29T09:13:39.305295+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1332,43 +1332,43 @@
       "name_en": "Netherlands",
       "name_cn": "荷兰",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:14:00.258396+00:00",
+      "scraped_at": "2026-11-29T09:13:45.352118+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1377,31 +1377,31 @@
       "name_en": "Poland",
       "name_cn": "波兰",
       "currency": "PLN",
-      "scraped_at": "2026-11-22T09:14:05.754422+00:00",
+      "scraped_at": "2026-11-29T09:13:49.869402+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 53.99,
           "regular_price_raw": "53,99",
-          "regular_price_cny": 88.8
+          "regular_price_cny": 88.3
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 36.99,
           "regular_price_raw": "36,99",
-          "regular_price_cny": 60.84
+          "regular_price_cny": 60.5
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 54.99,
           "regular_price_raw": "54,99",
-          "regular_price_cny": 90.45
+          "regular_price_cny": 89.94
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 84.99,
           "regular_price_raw": "84,99",
-          "regular_price_cny": 139.79
+          "regular_price_cny": 139.01
         }
       ]
     },
@@ -1410,31 +1410,31 @@
       "name_en": "Portugal",
       "name_cn": "葡萄牙",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:14:09.045678+00:00",
+      "scraped_at": "2026-11-29T09:13:55.244204+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1443,16 +1443,16 @@
       "name_en": "Moldova",
       "name_cn": "摩尔多瓦",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:14:15.418322+00:00",
+      "scraped_at": "2026-11-29T09:14:03.470215+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 8.99,
           "regular_price_raw": "8.99",
-          "regular_price_cny": 60.01
+          "regular_price_cny": 59.91
         }
       ]
     },
@@ -1461,16 +1461,16 @@
       "name_en": "Romania",
       "name_cn": "罗马尼亚",
       "currency": "RON",
-      "scraped_at": "2026-11-22T09:14:20.859203+00:00",
+      "scraped_at": "2026-11-29T09:14:11.397405+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 4.75,
           "intro_price_raw": "4,75",
-          "intro_price_cny": 6.5,
+          "intro_price_cny": 6.48,
           "regular_price": 40.0,
           "regular_price_raw": "40,00",
-          "regular_price_cny": 54.74
+          "regular_price_cny": 54.57
         }
       ]
     },
@@ -1479,7 +1479,7 @@
       "name_en": "Russia",
       "name_cn": "俄罗斯",
       "currency": "RUB",
-      "scraped_at": "2026-11-22T09:14:26.952539+00:00",
+      "scraped_at": "2026-11-29T09:14:16.938744+00:00",
       "plans": []
     },
     {
@@ -1487,43 +1487,43 @@
       "name_en": "Slovakia",
       "name_cn": "斯洛伐克",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:14:31.300568+00:00",
+      "scraped_at": "2026-11-29T09:14:22.972391+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 8.99,
           "regular_price_raw": "8,99",
-          "regular_price_cny": 65.82
+          "regular_price_cny": 65.61
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 12.99,
           "regular_price_raw": "12,99",
-          "regular_price_cny": 95.1
+          "regular_price_cny": 94.8
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 20.99,
           "regular_price_raw": "20,99",
-          "regular_price_cny": 153.67
+          "regular_price_cny": 153.18
         }
       ]
     },
@@ -1532,16 +1532,16 @@
       "name_en": "Slovenia",
       "name_cn": "斯洛文尼亚",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:14:37.045533+00:00",
+      "scraped_at": "2026-11-29T09:14:30.600428+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1550,16 +1550,16 @@
       "name_en": "Albania",
       "name_cn": "阿尔巴尼亚",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:14:45.039077+00:00",
+      "scraped_at": "2026-11-29T09:14:36.813968+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -1568,43 +1568,43 @@
       "name_en": "Sweden",
       "name_cn": "瑞典",
       "currency": "SEK",
-      "scraped_at": "2026-11-22T09:14:48.510310+00:00",
+      "scraped_at": "2026-11-29T09:14:42.061527+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.53,
+          "intro_price_cny": 6.49,
           "regular_price": 135.0,
           "regular_price_raw": "135",
-          "regular_price_cny": 88.09
+          "regular_price_cny": 87.64
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.53,
+          "intro_price_cny": 6.49,
           "regular_price": 95.0,
           "regular_price_raw": "95",
-          "regular_price_cny": 61.99
+          "regular_price_cny": 61.67
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.53,
+          "intro_price_cny": 6.49,
           "regular_price": 145.0,
           "regular_price_raw": "145",
-          "regular_price_cny": 94.62
+          "regular_price_cny": 94.13
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 10.0,
           "intro_price_raw": "10",
-          "intro_price_cny": 6.53,
+          "intro_price_cny": 6.49,
           "regular_price": 215.0,
           "regular_price_raw": "215",
-          "regular_price_cny": 140.3
+          "regular_price_cny": 139.57
         }
       ]
     },
@@ -1613,31 +1613,31 @@
       "name_en": "Turkey",
       "name_cn": "土耳其",
       "currency": "TRY",
-      "scraped_at": "2026-11-22T09:14:52.789751+00:00",
+      "scraped_at": "2026-11-29T09:14:45.160637+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 419.0,
           "regular_price_raw": "419",
-          "regular_price_cny": 55.34
+          "regular_price_cny": 55.03
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 269.0,
           "regular_price_raw": "269",
-          "regular_price_cny": 35.53
+          "regular_price_cny": 35.33
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 409.0,
           "regular_price_raw": "409",
-          "regular_price_cny": 54.02
+          "regular_price_cny": 53.72
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 529.0,
           "regular_price_raw": "529",
-          "regular_price_cny": 69.87
+          "regular_price_cny": 69.48
         }
       ]
     },
@@ -1646,13 +1646,13 @@
       "name_en": "Ukraine",
       "name_cn": "乌克兰",
       "currency": "UAH",
-      "scraped_at": "2026-11-22T09:14:58.517828+00:00",
+      "scraped_at": "2026-11-29T09:14:50.586926+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "auto_renew_price": 230.0,
           "auto_renew_price_raw": "230,00",
-          "auto_renew_price_cny": 34.24
+          "auto_renew_price_cny": 34.0
         }
       ]
     },
@@ -1661,16 +1661,16 @@
       "name_en": "Bosnia and Herzegovina",
       "name_cn": "波斯尼亚和黑塞哥维那",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:15:06.129937+00:00",
+      "scraped_at": "2026-11-29T09:14:56.973925+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 8.99,
           "regular_price_raw": "8.99",
-          "regular_price_cny": 60.01
+          "regular_price_cny": 59.91
         }
       ]
     },
@@ -1679,16 +1679,16 @@
       "name_en": "Montenegro",
       "name_cn": "黑山",
       "currency": "EUR",
-      "scraped_at": "2026-11-22T09:15:11.328326+00:00",
+      "scraped_at": "2026-11-29T09:15:02.260955+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 7.32,
+          "intro_price_cny": 7.3,
           "regular_price": 11.99,
           "regular_price_raw": "11,99",
-          "regular_price_cny": 87.78
+          "regular_price_cny": 87.5
         }
       ]
     },
@@ -1697,16 +1697,16 @@
       "name_en": "Serbia",
       "name_cn": "塞尔维亚",
       "currency": "RSD",
-      "scraped_at": "2026-11-22T09:15:20.408828+00:00",
+      "scraped_at": "2026-11-29T09:15:08.216891+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 110.0,
           "intro_price_raw": "110",
-          "intro_price_cny": 6.84,
+          "intro_price_cny": 6.82,
           "regular_price": 950.0,
           "regular_price_raw": "950",
-          "regular_price_cny": 59.08
+          "regular_price_cny": 58.92
         }
       ]
     },
@@ -1715,7 +1715,7 @@
       "name_en": "Australia",
       "name_cn": "澳大利亚",
       "currency": "AUD",
-      "scraped_at": "2026-11-22T09:15:51.455268+00:00",
+      "scraped_at": "2026-11-29T09:15:39.257998+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-AU/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -1723,31 +1723,31 @@
       "name_en": "Hong Kong",
       "name_cn": "香港",
       "currency": "HKD",
-      "scraped_at": "2026-11-22T09:15:55.677411+00:00",
+      "scraped_at": "2026-11-29T09:15:43.432863+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 100.0,
           "regular_price_raw": "100",
-          "regular_price_cny": 85.52
+          "regular_price_cny": 85.11
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 60.0,
           "regular_price_raw": "60",
-          "regular_price_cny": 51.31
+          "regular_price_cny": 51.07
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 90.0,
           "regular_price_raw": "90",
-          "regular_price_cny": 76.97
+          "regular_price_cny": 76.6
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 120.0,
           "regular_price_raw": "120",
-          "regular_price_cny": 102.63
+          "regular_price_cny": 102.14
         }
       ]
     },
@@ -1756,31 +1756,31 @@
       "name_en": "India",
       "name_cn": "印度",
       "currency": "INR",
-      "scraped_at": "2026-11-22T09:15:59.646805+00:00",
+      "scraped_at": "2026-11-29T09:15:46.475341+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 879.0,
           "regular_price_raw": "879",
-          "regular_price_cny": 63.31
+          "regular_price_cny": 63.02
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 499.0,
           "regular_price_raw": "499",
-          "regular_price_cny": 35.94
+          "regular_price_cny": 35.77
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 699.0,
           "regular_price_raw": "699",
-          "regular_price_cny": 50.34
+          "regular_price_cny": 50.11
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 1089.0,
           "regular_price_raw": "1,089",
-          "regular_price_cny": 78.43
+          "regular_price_cny": 78.07
         }
       ]
     },
@@ -1789,16 +1789,16 @@
       "name_en": "Malaysia",
       "name_cn": "马来西亚",
       "currency": "MYR",
-      "scraped_at": "2026-11-22T09:16:06.936735+00:00",
+      "scraped_at": "2026-11-29T09:15:51.832420+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 5.0,
           "intro_price_raw": "5.00",
-          "intro_price_cny": 8.11,
+          "intro_price_cny": 8.09,
           "regular_price": 20.0,
           "regular_price_raw": "20.00",
-          "regular_price_cny": 32.46
+          "regular_price_cny": 32.35
         }
       ]
     },
@@ -1807,43 +1807,43 @@
       "name_en": "New Zealand",
       "name_cn": "新西兰",
       "currency": "NZD",
-      "scraped_at": "2026-11-22T09:16:10.432102+00:00",
+      "scraped_at": "2026-11-29T09:15:55.200969+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 3.65,
+          "intro_price_cny": 3.64,
           "regular_price": 20.95,
           "regular_price_raw": "20.95",
-          "regular_price_cny": 76.5
+          "regular_price_cny": 76.36
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 2.0,
           "intro_price_raw": "2",
-          "intro_price_cny": 7.3,
+          "intro_price_cny": 7.29,
           "regular_price": 15.95,
           "regular_price_raw": "15.95",
-          "regular_price_cny": 58.24
+          "regular_price_cny": 58.13
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 3.65,
+          "intro_price_cny": 3.64,
           "regular_price": 21.95,
           "regular_price_raw": "21.95",
-          "regular_price_cny": 80.15
+          "regular_price_cny": 80.0
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 3.65,
+          "intro_price_cny": 3.64,
           "regular_price": 32.95,
           "regular_price_raw": "32.95",
-          "regular_price_cny": 120.32
+          "regular_price_cny": 120.1
         }
       ]
     },
@@ -1852,16 +1852,16 @@
       "name_en": "Philippines",
       "name_cn": "菲律宾",
       "currency": "PHP",
-      "scraped_at": "2026-11-22T09:16:15.777290+00:00",
+      "scraped_at": "2026-11-29T09:16:00.435983+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 59.0,
           "intro_price_raw": "59.00",
-          "intro_price_cny": 6.15,
+          "intro_price_cny": 6.17,
           "regular_price": 225.0,
           "regular_price_raw": "225.00",
-          "regular_price_cny": 23.46
+          "regular_price_cny": 23.52
         }
       ]
     },
@@ -1870,43 +1870,43 @@
       "name_en": "Singapore",
       "name_cn": "新加坡",
       "currency": "SGD",
-      "scraped_at": "2026-11-22T09:16:19.237989+00:00",
+      "scraped_at": "2026-11-29T09:16:03.969909+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 5.18,
+          "intro_price_cny": 5.17,
           "regular_price": 13.9,
           "regular_price_raw": "13.90",
-          "regular_price_cny": 71.96
+          "regular_price_cny": 71.81
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 5.18,
+          "intro_price_cny": 5.17,
           "regular_price": 10.99,
           "regular_price_raw": "10.99",
-          "regular_price_cny": 56.89
+          "regular_price_cny": 56.78
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 5.18,
+          "intro_price_cny": 5.17,
           "regular_price": 14.99,
           "regular_price_raw": "14.99",
-          "regular_price_cny": 77.6
+          "regular_price_cny": 77.44
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 1.0,
           "intro_price_raw": "1",
-          "intro_price_cny": 5.18,
+          "intro_price_cny": 5.17,
           "regular_price": 21.9,
           "regular_price_raw": "21.90",
-          "regular_price_cny": 113.37
+          "regular_price_cny": 113.14
         }
       ]
     },
@@ -1915,16 +1915,16 @@
       "name_en": "Indonesia",
       "name_cn": "印度尼西亚",
       "currency": "IDR",
-      "scraped_at": "2026-11-22T09:16:25.470955+00:00",
+      "scraped_at": "2026-11-29T09:16:11.348024+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 14999.0,
           "intro_price_raw": "14.999",
-          "intro_price_cny": 5.47,
+          "intro_price_cny": 5.45,
           "regular_price": 82999.0,
           "regular_price_raw": "82.999",
-          "regular_price_cny": 30.28
+          "regular_price_cny": 30.14
         }
       ]
     },
@@ -1933,43 +1933,43 @@
       "name_en": "Japan",
       "name_cn": "日本",
       "currency": "JPY",
-      "scraped_at": "2026-11-22T09:16:31.140767+00:00",
+      "scraped_at": "2026-11-29T09:16:15.360418+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 150.0,
           "intro_price_raw": "150",
-          "intro_price_cny": 6.31,
+          "intro_price_cny": 6.27,
           "regular_price": 1300.0,
           "regular_price_raw": "1,300",
-          "regular_price_cny": 54.73
+          "regular_price_cny": 54.3
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 150.0,
           "intro_price_raw": "150",
-          "intro_price_cny": 6.31,
+          "intro_price_cny": 6.27,
           "regular_price": 850.0,
           "regular_price_raw": "850",
-          "regular_price_cny": 35.78
+          "regular_price_cny": 35.5
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 150.0,
           "intro_price_raw": "150",
-          "intro_price_cny": 6.31,
+          "intro_price_cny": 6.27,
           "regular_price": 1300.0,
           "regular_price_raw": "1,300",
-          "regular_price_cny": 54.73
+          "regular_price_cny": 54.3
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 150.0,
           "intro_price_raw": "150",
-          "intro_price_cny": 6.31,
+          "intro_price_cny": 6.27,
           "regular_price": 1550.0,
           "regular_price_raw": "1,550",
-          "regular_price_cny": 65.25
+          "regular_price_cny": 64.74
         }
       ]
     },
@@ -1978,16 +1978,16 @@
       "name_en": "Georgia",
       "name_cn": "格鲁吉亚",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:16:37.147584+00:00",
+      "scraped_at": "2026-11-29T09:16:21.542477+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 8.99,
           "regular_price_raw": "8.99",
-          "regular_price_cny": 60.01
+          "regular_price_cny": 59.91
         }
       ]
     },
@@ -1996,31 +1996,31 @@
       "name_en": "South Korea",
       "name_cn": "韩国",
       "currency": "KRW",
-      "scraped_at": "2026-11-22T09:16:40.901711+00:00",
+      "scraped_at": "2026-11-29T09:16:27.119555+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 15500.0,
           "regular_price_raw": "15,500",
-          "regular_price_cny": 76.87
+          "regular_price_cny": 77.45
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 10800.0,
           "regular_price_raw": "10,800",
-          "regular_price_cny": 53.56
+          "regular_price_cny": 53.97
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 14900.0,
           "regular_price_raw": "14,900",
-          "regular_price_cny": 73.89
+          "regular_price_cny": 74.45
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 19000.0,
           "regular_price_raw": "19,000",
-          "regular_price_cny": 94.23
+          "regular_price_cny": 94.94
         }
       ]
     },
@@ -2029,7 +2029,7 @@
       "name_en": "Thailand",
       "name_cn": "泰国",
       "currency": "THB",
-      "scraped_at": "2026-11-22T09:16:46.436060+00:00",
+      "scraped_at": "2026-11-29T09:16:34.526813+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
@@ -2038,10 +2038,10 @@
           "intro_price_cny": 6.91,
           "regular_price": 129.0,
           "regular_price_raw": "129.00",
-          "regular_price_cny": 25.48,
+          "regular_price_cny": 25.47,
           "auto_renew_price": 129.0,
           "auto_renew_price_raw": "129.00",
-          "auto_renew_price_cny": 25.48
+          "auto_renew_price_cny": 25.47
         }
       ]
     },
@@ -2050,7 +2050,7 @@
       "name_en": "Vietnam",
       "name_cn": "越南",
       "currency": "VND",
-      "scraped_at": "2026-11-22T09:16:54.439620+00:00",
+      "scraped_at": "2026-11-29T09:16:40.950880+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
@@ -2062,7 +2062,7 @@
           "regular_price_cny": 0.01,
           "auto_renew_price": 79000.0,
           "auto_renew_price_raw": "79.000,00",
-          "auto_renew_price_cny": 20.44
+          "auto_renew_price_cny": 20.38
         }
       ]
     },
@@ -2071,31 +2071,31 @@
       "name_en": "Hong Kong (ZH)",
       "name_cn": "香港(中文)",
       "currency": "HKD",
-      "scraped_at": "2026-11-22T09:16:59.561814+00:00",
+      "scraped_at": "2026-11-29T09:16:44.880225+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 100.0,
           "regular_price_raw": "100",
-          "regular_price_cny": 85.52
+          "regular_price_cny": 85.11
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 60.0,
           "regular_price_raw": "60",
-          "regular_price_cny": 51.31
+          "regular_price_cny": 51.07
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 90.0,
           "regular_price_raw": "90",
-          "regular_price_cny": 76.97
+          "regular_price_cny": 76.6
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 120.0,
           "regular_price_raw": "120",
-          "regular_price_cny": 102.63
+          "regular_price_cny": 102.14
         }
       ]
     },
@@ -2104,43 +2104,43 @@
       "name_en": "Taiwan",
       "name_cn": "台湾",
       "currency": "TWD",
-      "scraped_at": "2026-11-22T09:17:05.167633+00:00",
+      "scraped_at": "2026-11-29T09:16:48.919145+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 30.0,
           "intro_price_raw": "30",
-          "intro_price_cny": 6.07,
+          "intro_price_cny": 6.06,
           "regular_price": 339.0,
           "regular_price_raw": "339",
-          "regular_price_cny": 68.63
+          "regular_price_cny": 68.46
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 30.0,
           "intro_price_raw": "30",
-          "intro_price_cny": 6.07,
+          "intro_price_cny": 6.06,
           "regular_price": 259.0,
           "regular_price_raw": "259",
-          "regular_price_cny": 52.44
+          "regular_price_cny": 52.3
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 30.0,
           "intro_price_raw": "30",
-          "intro_price_cny": 6.07,
+          "intro_price_cny": 6.06,
           "regular_price": 349.0,
           "regular_price_raw": "349",
-          "regular_price_cny": 70.66
+          "regular_price_cny": 70.48
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 30.0,
           "intro_price_raw": "30",
-          "intro_price_cny": 6.07,
+          "intro_price_cny": 6.06,
           "regular_price": 449.0,
           "regular_price_raw": "449",
-          "regular_price_cny": 90.9
+          "regular_price_cny": 90.67
         }
       ]
     },
@@ -2149,43 +2149,43 @@
       "name_en": "South Africa",
       "name_cn": "南非",
       "currency": "ZAR",
-      "scraped_at": "2026-11-22T09:17:10.628340+00:00",
+      "scraped_at": "2026-11-29T09:16:53.381532+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 19.0,
           "intro_price_raw": "19",
-          "intro_price_cny": 7.2,
+          "intro_price_cny": 7.29,
           "regular_price": 209.0,
           "regular_price_raw": "209",
-          "regular_price_cny": 79.18
+          "regular_price_cny": 80.23
         },
         {
           "plan": "Game Pass Core",
           "intro_price": 19.0,
           "intro_price_raw": "19",
-          "intro_price_cny": 7.2,
+          "intro_price_cny": 7.29,
           "regular_price": 139.0,
           "regular_price_raw": "139",
-          "regular_price_cny": 52.66
+          "regular_price_cny": 53.36
         },
         {
           "plan": "Game Pass Standard",
           "intro_price": 19.0,
           "intro_price_raw": "19",
-          "intro_price_cny": 7.2,
+          "intro_price_cny": 7.29,
           "regular_price": 199.0,
           "regular_price_raw": "199",
-          "regular_price_cny": 75.39
+          "regular_price_cny": 76.39
         },
         {
           "plan": "Game Pass Ultimate",
           "intro_price": 19.0,
           "intro_price_raw": "19",
-          "intro_price_cny": 7.2,
+          "intro_price_cny": 7.29,
           "regular_price": 239.0,
           "regular_price_raw": "239",
-          "regular_price_cny": 90.55
+          "regular_price_cny": 91.75
         }
       ]
     },
@@ -2194,7 +2194,7 @@
       "name_en": "Canada (EN)",
       "name_cn": "加拿大(英语)",
       "currency": "CAD",
-      "scraped_at": "2026-11-22T09:17:41.687154+00:00",
+      "scraped_at": "2026-11-29T09:17:24.420263+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-CA/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -2202,7 +2202,7 @@
       "name_en": "United States",
       "name_cn": "美国",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:18:12.727055+00:00",
+      "scraped_at": "2026-11-29T09:17:55.466958+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/en-US/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -2210,31 +2210,31 @@
       "name_en": "Argentina",
       "name_cn": "阿根廷",
       "currency": "ARS",
-      "scraped_at": "2026-11-22T09:18:18.188119+00:00",
+      "scraped_at": "2026-11-29T09:17:59.503512+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 13999.0,
           "regular_price_raw": "13.999",
-          "regular_price_cny": 59.15
+          "regular_price_cny": 58.11
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 8999.0,
           "regular_price_raw": "8.999",
-          "regular_price_cny": 38.02
+          "regular_price_cny": 37.36
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 11999.0,
           "regular_price_raw": "11.999",
-          "regular_price_cny": 50.7
+          "regular_price_cny": 49.81
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 18999.0,
           "regular_price_raw": "18.999",
-          "regular_price_cny": 80.28
+          "regular_price_cny": 78.87
         }
       ]
     },
@@ -2243,16 +2243,16 @@
       "name_en": "Bolivia",
       "name_cn": "玻利维亚",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:18:26.606434+00:00",
+      "scraped_at": "2026-11-29T09:18:04.879689+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2261,31 +2261,31 @@
       "name_en": "Chile",
       "name_cn": "智利",
       "currency": "CLP",
-      "scraped_at": "2026-11-22T09:18:30.525215+00:00",
+      "scraped_at": "2026-11-29T09:18:10.664270+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 9990.0,
           "regular_price_raw": "9.990",
-          "regular_price_cny": 65.52
+          "regular_price_cny": 64.44
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 2496.6666666666665,
           "regular_price_raw": "7.490",
-          "regular_price_cny": 16.38
+          "regular_price_cny": 16.1
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 7496.666666666667,
           "regular_price_raw": "22.490",
-          "regular_price_cny": 49.17
+          "regular_price_cny": 48.36
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 11990.0,
           "regular_price_raw": "11.990",
-          "regular_price_cny": 78.64
+          "regular_price_cny": 77.34
         }
       ]
     },
@@ -2294,31 +2294,31 @@
       "name_en": "Colombia",
       "name_cn": "哥伦比亚",
       "currency": "COP",
-      "scraped_at": "2026-11-22T09:18:36.114713+00:00",
+      "scraped_at": "2026-11-29T09:18:14.829088+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "regular_price": 41900.0,
           "regular_price_raw": "41.900",
-          "regular_price_cny": 81.59
+          "regular_price_cny": 80.0
         },
         {
           "plan": "Game Pass Core",
           "regular_price": 29900.0,
           "regular_price_raw": "29.900",
-          "regular_price_cny": 58.22
+          "regular_price_cny": 57.09
         },
         {
           "plan": "Game Pass Standard",
           "regular_price": 39900.0,
           "regular_price_raw": "39.900",
-          "regular_price_cny": 77.7
+          "regular_price_cny": 76.18
         },
         {
           "plan": "Game Pass Ultimate",
           "regular_price": 49900.0,
           "regular_price_raw": "49.900",
-          "regular_price_cny": 97.17
+          "regular_price_cny": 95.27
         }
       ]
     },
@@ -2327,13 +2327,13 @@
       "name_en": "Costa Rica",
       "name_cn": "哥斯达黎加",
       "currency": "CRC",
-      "scraped_at": "2026-11-22T09:18:43.926629+00:00",
+      "scraped_at": "2026-11-29T09:18:24.574507+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "auto_renew_price": 4599.0,
           "auto_renew_price_raw": "4.599",
-          "auto_renew_price_cny": 68.7
+          "auto_renew_price_cny": 68.94
         }
       ]
     },
@@ -2342,16 +2342,16 @@
       "name_en": "Ecuador",
       "name_cn": "厄瓜多尔",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:18:55.505620+00:00",
+      "scraped_at": "2026-11-29T09:18:31.081537+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1,00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7,99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2360,16 +2360,16 @@
       "name_en": "Guatemala",
       "name_cn": "危地马拉",
       "currency": "GTQ",
-      "scraped_at": "2026-11-22T09:19:02.266345+00:00",
+      "scraped_at": "2026-11-29T09:18:38.893176+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 7.99,
           "intro_price_raw": "7.99",
-          "intro_price_cny": 6.99,
+          "intro_price_cny": 6.95,
           "regular_price": 65.99,
           "regular_price_raw": "65.99",
-          "regular_price_cny": 57.72
+          "regular_price_cny": 57.44
         }
       ]
     },
@@ -2378,16 +2378,16 @@
       "name_en": "Honduras",
       "name_cn": "洪都拉斯",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:19:08.459529+00:00",
+      "scraped_at": "2026-11-29T09:18:46.642698+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2396,7 +2396,7 @@
       "name_en": "Mexico",
       "name_cn": "墨西哥",
       "currency": "MXN",
-      "scraped_at": "2026-11-22T09:19:39.505856+00:00",
+      "scraped_at": "2026-11-29T09:19:17.682764+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/es-MX/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -2404,16 +2404,16 @@
       "name_en": "Nicaragua",
       "name_cn": "尼加拉瓜",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:19:45.054777+00:00",
+      "scraped_at": "2026-11-29T09:19:24.120723+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2422,16 +2422,16 @@
       "name_en": "Panama",
       "name_cn": "巴拿马",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:19:50.634868+00:00",
+      "scraped_at": "2026-11-29T09:19:30.295394+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2440,13 +2440,13 @@
       "name_en": "Peru",
       "name_cn": "秘鲁",
       "currency": "PEN",
-      "scraped_at": "2026-11-22T09:19:57.204425+00:00",
+      "scraped_at": "2026-11-29T09:19:36.677193+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "auto_renew_price": 32.99,
           "auto_renew_price_raw": "32.99",
-          "auto_renew_price_cny": 64.26
+          "auto_renew_price_cny": 63.3
         }
       ]
     },
@@ -2455,16 +2455,16 @@
       "name_en": "Paraguay",
       "name_cn": "巴拉圭",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:20:03.688705+00:00",
+      "scraped_at": "2026-11-29T09:19:42.732096+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2473,16 +2473,16 @@
       "name_en": "El Salvador",
       "name_cn": "萨尔瓦多",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:20:12.945844+00:00",
+      "scraped_at": "2026-11-29T09:19:50.457896+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2491,16 +2491,16 @@
       "name_en": "Uruguay",
       "name_cn": "乌拉圭",
       "currency": "USD",
-      "scraped_at": "2026-11-22T09:20:20.213028+00:00",
+      "scraped_at": "2026-11-29T09:19:57.851285+00:00",
       "plans": [
         {
           "plan": "PC Game Pass",
           "intro_price": 1.0,
           "intro_price_raw": "1.00",
-          "intro_price_cny": 6.67,
+          "intro_price_cny": 6.66,
           "regular_price": 7.99,
           "regular_price_raw": "7.99",
-          "regular_price_cny": 53.33
+          "regular_price_cny": 53.25
         }
       ]
     },
@@ -2509,7 +2509,7 @@
       "name_en": "Canada (FR)",
       "name_cn": "加拿大(法语)",
       "currency": "CAD",
-      "scraped_at": "2026-11-22T09:20:51.253038+00:00",
+      "scraped_at": "2026-11-29T09:20:28.890256+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/fr-CA/xbox-game-pass\", waiting until \"networkidle\"\n"
     },
     {
@@ -2517,7 +2517,7 @@
       "name_en": "Brazil",
       "name_cn": "巴西",
       "currency": "BRL",
-      "scraped_at": "2026-11-22T09:21:22.296536+00:00",
+      "scraped_at": "2026-11-29T09:20:59.930781+00:00",
       "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.xbox.com/pt-BR/xbox-game-pass\", waiting until \"networkidle\"\n"
     }
   ]
